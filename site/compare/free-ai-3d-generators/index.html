@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-product="printready" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free AI 3D generators for 3D printing (4 scored, open data) — PrintReady AI</title>
+  <meta name="description" content="Same 6 locked prompts, scored with trimesh and OrcaSlicer (Bambu A1 PLA). Means on rubric v0.2: Hunyuan3D-2.1 ~83.2, Hunyuan3D-2 ~82.2, Tripo H2.5 free export ~78.3, Meshy 6 Lite free plan ~77.9. Near ties, not a single winner. Slicer-measured only; nothing physically printed yet." />
+  <meta name="robots" content="index,follow" />
+  <link rel="stylesheet" href="../../css/site.css" />
+  <link rel="alternate" type="application/atom+xml" title="PrintReady AI scorecard updates" href="https://basileion.github.io/printready/feed.xml" />
+  <link rel="canonical" href="https://basileion.github.io/printready/compare/free-ai-3d-generators/" />
+  <meta property="og:url" content="https://basileion.github.io/printready/compare/free-ai-3d-generators/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PrintReady AI" />
+  <meta property="og:title" content="Free AI 3D generators for 3D printing (4 scored, open data) — PrintReady AI" />
+  <meta property="og:description" content="Hunyuan3D-2.1 ~83.2, Hunyuan3D-2 ~82.2, Tripo H2.5 free export ~78.3, Meshy 6 Lite free plan ~77.9 on the same 6 prompts. Near ties, not a winner. Open CSV data." />
+  <meta property="og:image" content="https://basileion.github.io/printready/img/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free AI 3D generators for 3D printing — PrintReady AI" />
+  <meta name="twitter:description" content="4 free-to-run generators, same locked prompts. Highest mean: Hunyuan3D-2.1 ~83.2. Then Hunyuan3D-2 ~82.2, Tripo H2.5 ~78.3, Meshy 6 Lite ~77.9." />
+  <meta name="twitter:image" content="https://basileion.github.io/printready/img/og.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Free AI 3D generators for 3D printing (4 scored, open data) — PrintReady AI", "url": "https://basileion.github.io/printready/compare/free-ai-3d-generators/", "description": "Same 6 locked prompts, scored with trimesh and OrcaSlicer. Means on rubric v0.2: Hunyuan3D-2.1 ~83.2, Hunyuan3D-2 ~82.2, Tripo H2.5 free export ~78.3, Meshy 6 Lite free plan ~77.9.", "dateModified": "2026-11-26", "isPartOf": {"@id": "https://basileion.github.io/printready/#website"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which free AI 3D generator scored highest for 3D printing?", "acceptedAnswer": {"@type": "Answer", "text": "On locked prompts T01–T06 (rubric v0.2), Hunyuan3D-2.1 has the highest printability mean at ~83.2 (6/6 watertight, 0 hard-fails). Hunyuan3D-2 is ~82.2 (5/6 watertight; T05 26.9 hard-fail). Tripo H2.5 free export (~78.3) and Meshy 6 Lite free plan (~77.9) are a near tie. A small gap on 6 prompts is not a meaningful single winner. This is not Meshy 7.1 and not newer paid Tripo models. Hunyuan3D-2.1 main scores for T01/T04/T05/T06 included a Space-rembg ground plate (input artifact); matted re-test scores are T01 86.6, T04 98.2, T05 72.2, T06 95.6."}}, {"@type": "Question", "name": "Can I download the free meshes and sell prints?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the plan. Meshy free (Meshy 6 Lite scored) is 10 untextured Lite downloads/month, CC BY 4.0 (sell with credit to Meshy). Tripo free is 15 exports, H2.5 only, and non-commercial. The Tencent Hunyuan 3D 2.0 and 2.1 Community Licenses are royalty-free but not licensed in the EU, UK or South Korea. Check each vendor's license before selling. Sources and dates are on /costs/."}}, {"@type": "Question", "name": "Did you physically print these models?", "acceptedAnswer": {"@type": "Answer", "text": "No. Scores are slicer- and geometry-measured with trimesh and OrcaSlicer 2.4.2 (Bambu Lab A1, 0.4 mm nozzle, 0.20 mm Standard, Generic PLA). Nothing has been physically printed yet."}}]}, {"@type": "Dataset", "name": "Free AI 3D generator printability on locked prompts T01–T06", "url": "https://basileion.github.io/printready/compare/free-ai-3d-generators/", "dateModified": "2026-11-26", "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://basileion.github.io/printready/data/scores.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://basileion.github.io/printready/data/costs.csv"}]}]}</script>
+  <script src="../../js/grow.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="../../">Print<span>Ready</span> AI</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../scorecard/"><span class="nl-long">Scorecard</span><span class="nl-short">Scores</span></a></li>
+          <li><a href="../../check/"><span class="nl-long">Check a file</span><span class="nl-short">Check</span></a></li>
+          <li><a href="../../costs/">Costs</a></li>
+          <li><a href="../../data/">Data</a></li>
+          <li><a href="../../methodology/">Method</a></li>
+          <li><a href="../../newsletter/">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap section">
+    <p class="eyebrow">Compare · 4 free-to-run generators · T01–T06 · rubric v0.2 · updated 2026-11-26 ET</p>
+    <h1>Free AI 3D generators for 3D printing (4 scored, open data)</h1>
+    <ul class="lede" style="margin:8px 0 16px">
+      <li><strong>No single winner.</strong> On the same 6 locked prompts, Hunyuan3D-2.1 has the highest printability mean (~83.2; 6/6 watertight, 0 hard-fails), then Hunyuan3D-2 (~82.2; 5/6 watertight; T05 26.9 hard-fail). Tripo H2.5 free export (~78.3) and Meshy 6 Lite free plan (~77.9) are a near tie. A few points on 6 prompts is not a meaningful crown.</li>
+      <li><strong>What we measured:</strong> raw meshes checked with trimesh and sliced in OrcaSlicer 2.4.2 (Bambu Lab A1, 0.4 mm nozzle, 0.20 mm Standard, Generic PLA). Slicer-measured only; nothing physically printed yet. Full rows: <a href="../../scorecard/">scorecard</a> · <a href="../../data/scores.csv" data-grow="data_download">scores.csv</a>.</li>
+      <li><strong>Hunyuan3D-2.1 plate caveat:</strong> main-table scores for T01/T04/T05/T06 included a Space-rembg ground plate (an input artifact). Matted re-test scores: T01 86.6, T04 98.2, T05 72.2, T06 95.6. The ~83.2 mean keeps the original run for protocol parity. Details: <a href="../hunyuan3d-2-vs-2-1/">Hunyuan3D-2 vs 2.1</a>.</li>
+      <li><strong>Not scored here:</strong> Meshy 7.1 (Pro download) and newer paid Tripo models, plus Rodin, TRELLIS, Hitem3D and MakeIt3D, are queued.</li>
+      <li>Pairwise pages: <a href="../meshy-vs-tripo/">Meshy vs Tripo</a> · <a href="../meshy-6-lite-vs-hunyuan3d-2-1/">Meshy 6 Lite vs Hunyuan3D-2.1</a> · <a href="../hunyuan3d-2-vs-2-1/">Hunyuan3D-2 vs 2.1</a>.</li>
+    </ul>
+
+    <h2>Side-by-side (printability + free-plan facts)</h2>
+    <div class="table-wrap" role="region" aria-label="Four free AI 3D generators compared" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Fact</th>
+            <th scope="col">Hunyuan3D-2.1</th>
+            <th scope="col">Hunyuan3D-2</th>
+            <th scope="col">Tripo H2.5 (free export)</th>
+            <th scope="col">Meshy 6 Lite (free plan)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Printability mean (T01–T06)</th>
+            <td>~83.2</td>
+            <td>~82.2</td>
+            <td>~78.3</td>
+            <td>~77.9</td>
+          </tr>
+          <tr>
+            <th scope="row">Watertight</th>
+            <td>6/6</td>
+            <td>5/6</td>
+            <td>5/6</td>
+            <td>6/6</td>
+          </tr>
+          <tr>
+            <th scope="row">Hard-fail</th>
+            <td>0/6</td>
+            <td>1/6 (T05 26.9)</td>
+            <td>1/6 (T04 34.8, not watertight)</td>
+            <td>1/6 (T05 39.0, slice)</td>
+          </tr>
+          <tr>
+            <th scope="row">Free downloads?</th>
+            <td>Yes — public Hunyuan Space (no download cap in the same sense as the hosted apps)</td>
+            <td>Yes — public Hunyuan Space</td>
+            <td>Yes, limited — 15 exports, H2.5 only (checked 2026-11-06)</td>
+            <td>Yes, limited — 10 untextured Meshy 6 Lite/mo; 7.x/textured need Pro (checked 2026-10-31)</td>
+          </tr>
+          <tr>
+            <th scope="row">License (free)</th>
+            <td>Community License, royalty-free; not licensed in the EU, UK or South Korea</td>
+            <td>Community License, royalty-free; not licensed in the EU, UK or South Korea</td>
+            <td>Public models, non-commercial</td>
+            <td>CC BY 4.0 (sell with credit to Meshy)</td>
+          </tr>
+          <tr>
+            <th scope="row">Per-prompt scores</th>
+            <td>T01 81.7, T02 83.2, T03 96.7, T04 81.6, T05 73.8, T06 82.3</td>
+            <td>T01 98.2, T02 86.9, T03 89.8, T04 100, T05 26.9, T06 91.7</td>
+            <td>T01 96.1, T02 83.4, T03 88.2, T04 34.8, T05 70.7, T06 96.5</td>
+            <td>T01 99.5, T02 80.5, T03 80.0, T04 81.2, T05 39.0, T06 86.9</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px"><small>Means are the average of the six T01–T06 rubric v0.2 scores. Cost and license details: <a href="../../costs/">/costs/</a> · <a href="../../data/costs.csv" data-grow="data_download">costs.csv</a> (CC BY 4.0). Hunyuan Space / Community License notes are from the existing costs page; Meshy pricing checked 2026-10-31, Tripo 2026-11-06.</small></p>
+
+    <h2>Who to try first at $0</h2>
+    <ul class="lede">
+      <li><strong>Selling prints?</strong> Free Meshy 6 Lite is CC BY 4.0 (sell with credit) and went 6/6 watertight. Free Tripo is non-commercial. Hunyuan Community Licenses are royalty-free but are not licensed in the EU, UK or South Korea. Read each vendor's license before you sell.</li>
+      <li><strong>Personal prints, hosted app?</strong> Tripo gives more free exports (15 vs Meshy's 10) and scored about the same as Meshy (~78.3 vs ~77.9). Watch thin walls and T04-type parts on Tripo (T04 34.8, not watertight).</li>
+      <li><strong>Want the highest mean we measured?</strong> Hunyuan3D-2.1 (~83.2) then Hunyuan3D-2 (~82.2), run on public Spaces, not a 10- or 15-export monthly cap. See the plate caveat above.</li>
+    </ul>
+
+    <h2>What this does <em>not</em> answer yet</h2>
+    <ul class="lede">
+      <li>This is Meshy <strong>6 Lite free plan</strong>, not Meshy 7.1. This is Tripo <strong>H2.5 free export</strong> only — not newer paid Tripo models.</li>
+      <li>Scores are slicer- and geometry-measured; nothing physically printed yet.</li>
+      <li>Thin-feature prompts T07/T08 are scored on Hunyuan3D-2 and 2.1 only; Meshy and Tripo T07/T08 are queued.</li>
+    </ul>
+
+    <div class="band" style="margin-top:32px" id="get-scores">
+      <div>
+        <h2>Get Friday scores by email</h2>
+        <p>We email when Meshy 7.1, Hitem3D, Rodin, MakeIt3D or TRELLIS printability scores land — free, double opt-in.</p>
+      </div>
+      <div style="display:grid;gap:10px;min-width:min(100%,18rem)">
+        <form class="form" style="max-width:none;display:flex;flex-wrap:wrap;gap:8px;align-items:stretch" action="https://app.kit.com/forms/10124123/subscriptions" method="post" aria-label="Get an email when more generator scores land">
+          <label class="skip" for="cmp-email">Email</label>
+          <input id="cmp-email" type="email" name="email_address" required placeholder="you@example.com" autocomplete="email" style="flex:1 1 10rem;min-width:10rem" />
+          <button class="btn btn-primary" type="submit" data-grow="newsletter_submit">Email me the scores</button>
+        </form>
+        <p class="form-note" style="margin:0">Confirmation email required. <a href="/printready/privacy/">Privacy</a>. Or <a href="../../feed.xml" data-grow="rss">RSS</a>.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap legal">Compare page 2026-11-26 · 4 generators, T01–T06 means: HY2.1 ~83.2 · HY2 ~82.2 · Tripo H2.5 ~78.3 · Meshy 6 Lite ~77.9 · <a href="../../data/">Open data (CSV/JSON, CC BY 4.0)</a> · Privacy: cookieless page-view and link-click counts only · <a href="/printready/privacy/">Privacy</a> · <a href="/printready/terms/">Terms</a> · <a href="mailto:basileion.ops@gmail.com">Contact</a></div>
+  </footer>
+</body>
+</html>

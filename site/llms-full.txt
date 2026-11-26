@@ -70,6 +70,8 @@ Not checked in the browser: wall thickness, self-intersections, hull fill, overh
 
 ## Compare: Hunyuan3D-2 vs Hunyuan3D-2.1 (published 2026-11-06)
 URL: https://basileion.github.io/printready/compare/hunyuan3d-2-vs-2-1/
+Compare (2026-11-26): Free AI 3D generators for 3D printing (4 scored) — Hunyuan3D-2.1 ~83.2, Hunyuan3D-2 ~82.2, Tripo H2.5 free export ~78.3, Meshy 6 Lite free plan ~77.9. https://basileion.github.io/printready/compare/free-ai-3d-generators/
+
 Both open-weights Tencent. Main-table means on rubric v0.2, same 6 locked prompts: Hunyuan3D-2 ~82.2 (5/6 watertight; T05 hard-fail 26.9) vs Hunyuan3D-2.1 ~83.2 (6/6 watertight). HY2.1 main-table T01/T04/T05/T06 included a thin ground plate from Space background removal on off-white refs (wall ~0.29 mm, hull fill ~7%); correction re-test with local matted RGBA removed the plate on 4/4 (T01 86.6, T04 98.2, T05 72.2, T06 95.6). Main scorecard table unchanged (same protocol). Printable ≠ matches prompt: HY2.1 T03 scored 96.7 but was a hex prism / wrong shape. Matches prompt? column now live on the scorecard (T03 = no).
 
 
