@@ -4,7 +4,7 @@ Every number is copied from the vendor's own pricing page on checked_et. Re-chec
 import csv, json, html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-PAGE_CHECKED = "2026-11-07"  # page last rebuilt; per-row checked_et below
+PAGE_CHECKED = "2026-11-29"  # page last rebuilt; per-row checked_et below
 ROWS = [
  dict(tool="Hunyuan3D-2 (Tencent, open weights)", status="Scored: 5 of 6 watertight", scored=True,
       entry="$0 (public Hugging Face Space or self-hosted GPU)", free="Free; the public Space is rate-limited",
@@ -27,25 +27,32 @@ ROWS = [
      license="Hosted: Tencent Cloud / platform ToS (open-weights 2.x community license does not cover hosted 3.1)",
      source="https://www.tencentcloud.com/document/product/1281/74121", checked="2026-11-07"),
  dict(tool="Meshy", status="Scored: Meshy 6 Lite free plan (not flagship 7.1); T01 99.5 … T05 39", scored=True,
-      entry="Pro $20/mo ($10 first month for new users); 1,000 credits, up to 100 assets", free="100 credits/month (20 per Meshy 7.1 image-to-3D, the default), low queue priority. Free plan: 10 untextured Meshy 6 Lite downloads/month (help.meshy.ai). Meshy 6/7/7.1 (the default) and textured models need Pro to download — our 2026-10-31 free-account test used Meshy 7.1 and hit that Pro paywall. Pro: unlimited",
+      entry="Pro $20/mo list (1,000 credits, up to 100 assets). Official Black Friday (Nov 23–Dec 2, 2026; no code, applied at checkout, cannot be combined with other codes): yearly Pro 40% off, billed $144 today + 2 months free; Premium 50% off, billed $240 today (3,000 credits, up to 300 assets); Ultra 20% off, billed $960 today (8,000 credits). Monthly cards also show 50% off first month; exact discount can vary by plan/region — confirm at checkout.",
+      free="100 credits/month (20 per Meshy 7.1 image-to-3D, the default), low queue priority. Free plan: 10 untextured Meshy 6 Lite downloads/month (help.meshy.ai). Meshy 6/7/7.1 (the default) and textured models need Pro to download — our 2026-10-31 free-account test used Meshy 7.1 and hit that Pro paywall. Pro: unlimited",
       free_dl="Yes, limited — 10 untextured Meshy 6 Lite downloads/mo; 7.x/textured need Pro",
-      per_model="About $0.20 per asset at $20 ($0.10 in the $10 first month)", basis="Vendor's 'up to 100 assets' ÷ price; not print success",
-      license="Free: CC BY 4.0 (sell with credit to Meshy). Paid: you own the assets", source="https://www.meshy.ai/pricing", checked="2026-11-07"),
+      per_model="About $0.20 per asset at $20/mo list (vendor 'up to 100 assets'). Yearly BF Pro is $144 billed today — confirm at checkout.",
+      basis="List and sale prices read from meshy.ai/pricing Yearly/Monthly toggles on 2026-11-29 ET; not print success",
+      license="Free: CC BY 4.0 (sell with credit to Meshy). Paid: you own the assets", source="https://www.meshy.ai/pricing", checked="2026-11-29"),
  dict(tool="Tripo", status="Scored: Tripo H2.5 free export (not newer paid models); mean ~78.3; 5/6 watertight; 1/6 hard-fail (T04)", scored=True,
-      entry="Pro $20/mo billed annually ($240/yr); 3,000 credits ≈ 200 models", free="200 credits/month ≈ 13 models; free exports capped at 15 (H2.5 only)",
+      entry="Pro list $20/mo billed annually ($240/yr); 3,000 credits ≈ 200 models. Official Black Friday (ends Dec 4, 1:00 AM America/New_York): yearly Pro 50% off, $10/mo billed $120/yr; Max 60% off, $36/mo billed $432/yr (25,000 credits). Confirm the price at checkout before paying.",
+      free="200 credits/month ≈ 13 models; free exports capped at 15 (H2.5 only)",
       free_dl="Yes, limited — 15 exports, H2.5 only (not newer models)",
-      per_model="$0.16 per model (vendor's own figure, annual Pro)", basis="Vendor-stated; not print success",
-      license="Free: public models, non-commercial use. Pro: private, commercial use", source="https://www.tripo3d.ai/pricing", checked="2026-11-07"),
+      per_model="$0.16 per model at list annual Pro (vendor's own figure). Yearly BF Pro is $120/yr.",
+      basis="List and sale prices read from tripo3d.ai/pricing Annual toggle on 2026-11-29 ET; not print success",
+      license="Free: public models, non-commercial use. Pro: private, commercial use", source="https://www.tripo3d.ai/pricing", checked="2026-11-29"),
  dict(tool="Rodin (Hyper3D)", status="Queued, not scored yet", scored=False,
-      entry="Creator $30/mo, or $24/mo billed yearly ($288); about 60 models", free="Generate and preview free; pay by result when you confirm; 10 private assets",
+      entry="Creator $30/mo, or $24/mo billed yearly ($288); about 60 models. 2026-11-29 re-check: yearly still $24/mo ($288, 'Save 19%'); no Black Friday or holiday banner. Monthly Creator card showed $30 list / $15 (−50%) with no holiday label — confirm at checkout.",
+      free="Generate and preview free; pay by result when you confirm; 10 private assets",
       free_dl="Preview free; pay on confirm / limited private assets",
-      per_model="About $0.50 per model at $30/mo ($0.40 yearly)", basis="Vendor's 'about 60 models' ÷ price; not print success",
-      license="Paid plans: unlimited export and any use. Free: no 'any use' grant listed", source="https://hyper3d.ai/pricing", checked="2026-11-07"),
+      per_model="About $0.50 per model at $30/mo list ($0.40 at $24/mo yearly)", basis="Vendor's 'about 60 models' ÷ list price; sale cards should be confirmed at checkout; not print success",
+      license="Paid plans: unlimited export and any use. Free: no 'any use' grant listed", source="https://hyper3d.ai/pricing", checked="2026-11-29"),
  dict(tool="Hitem3D (Hi3D)", status="Queued, not scored yet", scored=False,
-      entry="Pro $19.90/mo, 1,000 credits/month (new users: $9.95/mo for the first year, $119.40 billed annually)", free="100 trial credits, lifetime; vendor says 'try up to 7 models'",
+      entry="Pro $19.90/mo, 1,000 credits/month (new users: $9.95/mo for the first year, $119.40 billed annually) — USD figures last fully read 2026-10-31. 2026-11-29: official page advertised a Black Friday sale (70% off first Ultra subscription; Pro shown at 50% off the first year). Prices rendered in GBP this check, so the USD amounts were not re-verified.",
+      free="100 trial credits, lifetime; vendor says 'try up to 7 models'",
       free_dl="Yes, trial — ~7 models (100 trial credits)",
-      per_model="About $0.20 per v2.1 geometry model at $19.90 (about $0.10 on the first-year offer)", basis="1,000 credits ÷ 10 credits per v2.1 geometry model; v3.0 Quality = 30 credits; not print success",
-      license="Not stated on the pricing page", source="https://www.hitem3d.ai/pricing", checked="2026-10-31"),
+      per_model="About $0.20 per v2.1 geometry model at the 2026-10-31 USD $19.90 list (about $0.10 on the first-year offer). GBP sale prices were visible 2026-11-29 but not converted.",
+      basis="USD list from 2026-10-31 pricing page; 2026-11-29 re-read showed a live BF banner but GBP currency, so USD not refreshed; 1,000 credits ÷ 10 credits per v2.1 geometry model; v3.0 Quality = 30 credits; not print success",
+      license="Not stated on the pricing page", source="https://www.hitem3d.ai/pricing", checked="2026-11-29"),
  dict(tool="Bambu MakerLab Image to 3D (MakerWorld)", status="Route to the engines above, not scored separately", scored=False,
       entry="No plan: credit packs from $3 for 350 credits (1,000 for $8); credits never expire", free="2 free Image to 3D generations per account, shared across engines; they don't refill",
       free_dl="Yes, 2 free gens/account (no refill), then credits",
@@ -65,7 +72,7 @@ ROWS = [
 FIELDS = ["tool","status","entry","free","free_dl","per_model","basis","license","source"]
 (SITE/"data"/"costs.json").write_text(json.dumps({
     "checked_et": PAGE_CHECKED,
-    "note": "Plan prices copied from each vendor's pricing page. Cost per model = vendor allowance ÷ price, NOT cost per printable model; scored so far: Hunyuan3D-2, Hunyuan3D-2.1, Meshy 6 Lite (free plan, not flagship 7.1) and Tripo H2.5 (free export). free_dl answers 'can I download on free?'. 2026-11-07: added Hunyuan 3D 3.1 hosted/MakerLab row (Tencent Cloud billing + MakerWorld credit guide); re-checked Meshy Pro $20, Tripo, Rodin Creator $30/$24, MakerLab packs, MakeIt3D Light/Heavy. Hitem3D and PrintPal left at 2026-10-31 (pricing pages JS-heavy / not re-verified this run).",
+    "note": "Plan prices copied from each vendor's pricing page. Cost per model = vendor allowance ÷ price, NOT cost per printable model; scored so far: Hunyuan3D-2, Hunyuan3D-2.1, Meshy 6 Lite (free plan, not flagship 7.1) and Tripo H2.5 (free export). free_dl answers 'can I download on free?'. 2026-11-29: re-read official Meshy, Tripo, Hyper3D and Hitem3D pricing pages. Meshy official BF (Nov 23–Dec 2, 2026): yearly Pro billed $144 today (40% off + 2 months free), Premium $240 (50% off), Ultra $960 (20% off); no code, confirm at checkout. Tripo official BF (ends Dec 4, 1:00 AM ET): yearly Pro $10/mo billed $120/yr (50% off), Max $36/mo billed $432/yr (60% off). Hyper3D: no holiday banner; yearly Creator still $24/mo ($288); monthly Creator card showed $15 (−50% of $30) with no holiday label. Hitem3D advertised 70% off first Ultra / Pro 50% off first year, but the page rendered in GBP so prior USD figures were not re-verified. MakerLab, PrintPal, MakeIt3D and hosted Hunyuan 3.1 rows were not re-checked this run.",
     "license": "CC BY 4.0",
     "rows": [{k: r[k] for k in FIELDS+["scored","checked"]} for r in ROWS]
 }, indent=1, ensure_ascii=False)+"\n")
@@ -133,6 +140,7 @@ page=f"""<!doctype html>
     <h1>What it costs to get a printable AI 3D model</h1>
     <ul class="lede" style="margin:8px 0 16px">
       <li>Is it worth paying for credits? Here is what each plan costs, what the free tier gives you, <strong>whether you can download on free</strong>, and whether you can sell prints.</li>
+      <li><strong>Holiday sales, checked 2026-11-29 ET from official pricing pages:</strong> Meshy Black Friday yearly plans through Dec 2, 2026 (Pro billed $144 today, 40% off + 2 months free; Premium $240; Ultra $960; no code). Tripo Black Friday yearly plans through Dec 4, 1:00 AM America/New_York (Pro $120/yr, Max $432/yr). Hyper3D had no holiday banner. Hitem3D (queued, not scored) advertised a sale but showed GBP, so we did not refresh USD figures. Confirm the price at checkout before you pay. No affiliate links on this page.</li>
       <li><strong>Cost per model below is the vendor's allowance divided by the price.</strong> It is not cost per <em>printable</em> model. Printability scores so far: Hunyuan3D-2, Hunyuan3D-2.1, <a href="../scorecard/#m6l-h" data-grow="scorecard">Meshy 6 Lite</a> (free plan, not flagship 7.1; 6 of 6 watertight, T05 slice hard-fail) and <a href="../scorecard/#th25-h" data-grow="scorecard">Tripo H2.5</a> (free export; mean ~78.3; 5 of 6 watertight; 1 of 6 hard-fail (T04)). Head-to-head: <a href="../compare/meshy-vs-tripo/">Meshy vs Tripo</a> · <a href="../compare/hunyuan3d-2-vs-2-1/">Hunyuan3D-2 vs 2.1</a>. Hunyuan 3D 3.1 (hosted/MakerLab), Rodin, Hitem3D, MakeIt3D and Meshy 7.1 are queued/watch (not scored) for the same locked prompts.</li>
       <li>Free downloads (short version): Hunyuan Space yes; Meshy 10 Lite/mo; Tripo <strong>15 exports, H2.5 only</strong>; Hitem3D ~7 trial; MakerLab 2 free; PrintPal 10 Draft STL; MakeIt3D free/packs yes (CC BY-NC gallery).</li>
       <li>Selling on Etsy or MakerWorld? Free tiers of Tripo and PrintPal are non-commercial; Meshy's free tier is CC BY 4.0 (credit Meshy); MakeIt3D free/packs are CC BY-NC. Read the license link before you sell.</li>
