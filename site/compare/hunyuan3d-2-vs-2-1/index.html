@@ -40,10 +40,18 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap section">
+  <main id="main" class="wrap section cv-main">
     <p class="eyebrow">Compare · rubric v0.2 · data 2026-10-31 · page 2026-11-06</p>
-    <h1>Hunyuan3D-2 vs Hunyuan3D-2.1 for 3D printing (same 6 prompts)</h1>
-    <ul class="lede" style="margin:8px 0 16px">
+    <h1>Hunyuan3D-2 vs 2.1: which should you try for 3D printing?</h1>
+    <div class="cv-hero">
+      <p class="lede cv-sub">Compare two free, open-weight AI generators on the same six objects to decide which one to use for your prints.</p>
+      <div class="cta-row cv-actions"><a class="btn btn-primary" href="../../check/" data-grow="hunyuan_hero_check">Check your STL free</a><a class="btn btn-ghost" href="../free-ai-3d-generators/" data-grow="hunyuan_hero_all_four_free_generators">All four free generators</a></div>
+      <div class="cv-proof">
+        <p><strong>4 generators scored</strong> · Hunyuan3D-2.1 ~83.2 · Hunyuan3D-2 ~82.2 (mean printability, same 6 prompts)</p>
+        <p><strong>Data last updated:</strong> <time datetime="2026-11-07">2026-11-07</time> · <a href="../../data/">Open CSV/JSON data</a> · Slicer-measured, not physically printed yet</p>
+      </div>
+    </div>
+    <ul class="cv-intro" style="margin:8px 0 16px">
       <li><strong>Answer:</strong> both are open-weights Tencent models. On our v0.2 rubric with locked prompts T01–T06, <strong>main-table means are ~82.2 (HY2, 5/6 watertight) vs ~83.2 (HY2.1, 6/6 watertight)</strong>.</li>
       <li>HY2.1 main-table scores for T01/T04/T05/T06 include Space rembg on our off-white refs, which produced a thin ground plate (wall ~0.29&nbsp;mm, hull fill ~7%). <strong>Correction re-test with local matted RGBA</strong> removed the plate on 4/4 and changed scores: T01 86.6, T04 98.2, T05 72.2, T06 95.6. Main scorecard table unchanged (same protocol for every generator); retests are disclosed separately.</li>
       <li><strong>Printable ≠ matches prompt.</strong> Hunyuan3D-2.1 prompt T03 scored 96.7 (highest AI score here) but looked like a hex prism / wrong shape — the scorecard now flags it with Matches prompt? = no (column live 2026-11-07).</li>
@@ -212,7 +220,8 @@
         <p class="form-note" style="margin:0">Confirmation email required. <a href="/printready/privacy/">Privacy</a>. Or <a href="../../feed.xml" data-grow="rss">RSS</a>.</p>
       </div>
     </div>
-  </main>
+  <section class="cv-endlinks"><p class="cv-next"><a class="btn btn-ghost" href="../../compare/meshy-6-lite-vs-hunyuan3d-2-1/" data-grow="hunyuan_end_next">Compare Meshy 6 Lite and Hunyuan3D-2.1 →</a></p></section>
+</main>
   <footer class="site-footer">
     <div class="wrap legal">Compare page 2026-11-06 · <a href="../../data/">Open data (CSV/JSON, CC BY 4.0)</a> · Privacy: cookieless page-view and link-click counts only · <a href="/printready/privacy/">Privacy</a> · <a href="/printready/terms/">Terms</a> · <a href="mailto:basileion.ops@gmail.com">Contact</a> · <a href="/printready/partners/">Sponsor</a></div>
   </footer>

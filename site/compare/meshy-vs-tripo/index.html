@@ -40,12 +40,18 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap section">
+  <main id="main" class="wrap section cv-main">
     <p class="eyebrow">Compare · printability head-to-head · scored 2026-11-07 ET · corrected 2026-11-07 ET · Meshy 6 Lite free + Tripo H2.5 free export</p>
-    <h1>Meshy vs Tripo for 3D printing (printability head-to-head)</h1>
-    <p class="muted" style="margin:0 0 12px">Building an AI 3D generator? <a href="../../partners/" data-grow="compare_partner_cta">See our labeled founding-partner slot or send credits to benchmark your newest model</a> — scores always stay independent.</p>
-    <ul class="lede" style="margin:8px 0 16px">
-      <li class="notice" role="note"><strong>Correction 2026-11-07:</strong> this page first said Tripo H2.5 had no watertight meshes, a mean of ~26.2 and that Meshy won by a wide margin. That came from a bug in our scorer: its cleanup step deleted zero-area sliver triangles from closed Tripo meshes, which opened holes. Fixed and re-scored; see the <a href="../../methodology/#changelog">methodology change log</a>.</li>
+    <h1>Meshy vs Tripo: which free model is better for your 3D printer?</h1>
+    <div class="cv-hero">
+      <p class="lede cv-sub">Compare the printability and free-download limits of Meshy 6 Lite and Tripo H2.5 before you spend credits or filament.</p>
+      <div class="cta-row cv-actions"><a class="btn btn-primary" href="../../check/" data-grow="meshy_tripo_hero_check">Check your STL free</a><a class="btn btn-ghost" href="#get-scores-details" data-grow="meshy_tripo_hero_see_the_comparison">See the comparison</a><a class="btn btn-ghost" href="../free-ai-3d-generators/" data-grow="meshy_tripo_hero_all_four_free_generators">All four free generators</a></div>
+      <div class="cv-proof">
+        <p><strong>4 generators scored</strong> · Tripo H2.5 ~78.3 · Meshy 6 Lite ~77.9 (mean printability, same 6 prompts)</p>
+        <p><strong>Data last updated:</strong> <time datetime="2026-11-07">2026-11-07</time> · <a href="../../data/">Open CSV/JSON data</a> · Slicer-measured, not physically printed yet</p>
+      </div>
+    </div>
+    <ul class="cv-intro" style="margin:8px 0 16px">
       <li><strong>Printability at $0: a near tie.</strong> Tripo H2.5 free export mean ~78.3 (5/6 watertight; 1 hard-fail, T04 not watertight) vs free-plan Meshy 6 Lite mean ~77.9 (6/6 watertight; 1 hard-fail, T05 slice). A 0.4-point gap on 6 prompts is noise, not a winner. Per prompt Tripo leads 4 (T02, T03, T05, T06) and Meshy leads 2 (T01, T04). Same locked prompts T01–T06, rubric v0.2. This is <strong>not</strong> Meshy 7.1 and <strong>not</strong> newer paid Tripo models.</li>
       <li><strong>Free downloads:</strong> Meshy 10 untextured Lite/mo (CC BY 4.0 — sell with credit). Tripo 15 exports, H2.5 only (non-commercial). Checked Meshy 2026-10-31 · Tripo 2026-11-06 on <a href="../../costs/">/costs/</a>.</li>
       <li><strong>Who to try first at $0:</strong> selling prints? Meshy 6 Lite: free models are CC BY 4.0 (sell with credit), and it went 6/6 watertight. Personal prints? Either works; Tripo gives more free exports (15 vs 10) and scored about the same, but free Tripo is non-commercial. Check thin walls on Tripo T05-type parts (wall p5 0.14&nbsp;mm).</li>
@@ -53,21 +59,9 @@
       <li>Also see: <a href="../free-ai-3d-generators/">All 4 free generators</a> · <a href="../meshy-6-lite-vs-hunyuan3d-2-1/">Meshy 6 Lite vs Hunyuan3D-2.1</a> · <a href="../../scorecard/#th25-h">Tripo H2.5 scorecard</a> · <a href="../../data/scores.csv" data-grow="data_download">scores.csv</a>.</li>
     </ul>
 
-    <div class="band" style="margin:0 0 24px" id="get-scores">
-      <div>
-        <h2>Get Friday scores by email</h2>
-        <p>We email when Meshy 7.1, Hitem3D, Rodin, MakeIt3D or TRELLIS printability scores land — free, double opt-in.</p>
-      </div>
-      <div style="display:grid;gap:10px;min-width:min(100%,18rem)">
-        <form class="form" style="max-width:none;display:flex;flex-wrap:wrap;gap:8px;align-items:stretch" action="https://app.kit.com/forms/10124123/subscriptions" method="post" aria-label="Get an email when more generator scores land">
-          <label class="skip" for="cmp-email">Email</label>
-          <input id="cmp-email" type="email" name="email_address" required placeholder="you@example.com" autocomplete="email" style="flex:1 1 10rem;min-width:10rem" />
-          <button class="btn btn-primary" type="submit" data-grow="newsletter_submit">Email me the scores</button>
-        </form>
-        <p class="form-note" style="margin:0">Confirmation email required. <a href="/printready/privacy/">Privacy</a>. Or <a href="../../feed.xml" data-grow="rss">RSS</a>.</p>
-      </div>
-    </div>
-    <h2>Side-by-side (docs + PrintReady status)</h2>
+        <p class="muted" style="margin:0 0 12px">Building an AI 3D generator? <a href="../../partners/" data-grow="compare_partner_cta">See our labeled founding-partner slot or send credits to benchmark your newest model</a> — scores always stay independent.</p>
+    <details class="notice cv-correction"><summary>Correction 2026-11-07: earlier Meshy vs Tripo results were wrong</summary><p><strong>Correction 2026-11-07:</strong> this page first said Tripo H2.5 had no watertight meshes, a mean of ~26.2 and that Meshy won by a wide margin. That came from a bug in our scorer: its cleanup step deleted zero-area sliver triangles from closed Tripo meshes, which opened holes. Fixed and re-scored; see the <a href="../../methodology/#changelog">methodology change log</a>.</p></details>
+    <h2 id="get-scores-details">Side-by-side (docs + PrintReady status)</h2>
     <div class="table-wrap" role="region" aria-label="Meshy vs Tripo free downloads license prices" tabindex="0">
       <table>
         <thead>
@@ -214,7 +208,19 @@
       <li>Other head-to-heads: <a href="../meshy-6-lite-vs-hunyuan3d-2-1/">Meshy 6 Lite vs Hunyuan3D-2.1</a> · <a href="../hunyuan3d-2-vs-2-1/">Hunyuan3D-2 vs 2.1</a>.</li>
     </ul>
 
-  </main>
+  <section class="cv-closing card" id="end-next" aria-labelledby="end-next-h">
+      <h2 id="end-next-h">Get the next printability scores by email</h2>
+      <p>Free updates when we score more AI 3D generators.</p>
+      <form class="form cv-form" action="https://app.kit.com/forms/10124123/subscriptions" method="post" aria-label="Get Friday scores by email">
+          <label class="skip" for="meshy_tripo-end-email">Email</label>
+          <input id="meshy_tripo-end-email" type="email" name="email_address" required placeholder="you@example.com" autocomplete="email" />
+          <button class="btn btn-primary" type="submit" data-grow="newsletter_submit">Get Friday scores</button>
+        </form>
+        <p class="form-note">Free, double opt-in, unsubscribe anytime. <a href="/printready/privacy/">Privacy</a>.</p>
+      <p>Follow updates by <a href="../../feed.xml" data-grow="rss">RSS</a>.</p>
+      <p id="get-scores" class="cv-next"><a class="btn btn-ghost" href="../../costs/" data-grow="meshy_tripo_end_next">See costs and licenses →</a></p>
+    </section>
+</main>
   <footer class="site-footer">
     <div class="wrap legal">Compare page 2026-11-07 · printability: Meshy 6 Lite ~77.9 vs Tripo H2.5 ~78.3 · <a href="../../data/">Open data (CSV/JSON, CC BY 4.0)</a> · Privacy: cookieless page-view and link-click counts only · <a href="/printready/privacy/">Privacy</a> · <a href="/printready/terms/">Terms</a> · <a href="mailto:basileion.ops@gmail.com">Contact</a> · <a href="/printready/partners/">Sponsor</a></div>
   </footer>

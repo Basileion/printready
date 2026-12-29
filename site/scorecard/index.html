@@ -44,10 +44,21 @@
     </div>
   </header>
 
-  <main id="main" class="wrap section">
-    <h1>Scorecard</h1>
-    <p class="muted" style="margin:0 0 16px">Got your own mesh? <a href="../check/">Check your STL, OBJ or GLB free in your browser</a>: watertight, non-manifold edges, parts and bed contact with the same definitions as rubric v0.2. Nothing is uploaded.</p>
-    <p class="muted" style="margin:0 0 16px">Building an AI 3D generator? <a href="../partners/" data-grow="scorecard_partner_cta">See our labeled founding-partner slot or send credits to benchmark your newest model</a> — scores always stay independent.</p>
+  <main id="main" class="wrap section cv-main">
+    <h1>Compare AI 3D generators by how printable their models are</h1>
+    <div class="cv-hero">
+      <p class="lede cv-sub">See per-model scores for holes, thin walls and supports before you choose a generator for your 3D printer.</p>
+      <form class="form cv-form" action="https://app.kit.com/forms/10124123/subscriptions" method="post" aria-label="Get Friday scores by email">
+          <label class="skip" for="scorecard-hero-email">Email</label>
+          <input id="scorecard-hero-email" type="email" name="email_address" required placeholder="you@example.com" autocomplete="email" />
+          <button class="btn btn-primary" type="submit" data-grow="scorecard_hero_newsletter">Get Friday scores</button>
+        </form>
+        <p class="form-note">Free, double opt-in, unsubscribe anytime. <a href="/printready/privacy/">Privacy</a>.</p><div class="cta-row cv-actions cv-secondary"><a class="btn btn-ghost" href="../check/" data-grow="scorecard_hero_check_your_stl_free">Check your STL free</a><a class="btn btn-ghost" href="../methodology/" data-grow="scorecard_hero_how_we_score">How we score</a></div>
+      <div class="cv-proof">
+        <p><strong>4 generators scored</strong> · Hunyuan3D-2.1 ~83.2 · Hunyuan3D-2 ~82.2 · Tripo H2.5 ~78.3 · Meshy 6 Lite ~77.9 (mean printability, same 6 prompts)</p>
+        <p><strong>Data last updated:</strong> <time datetime="2026-11-07">2026-11-07</time> · <a href="../data/">Open CSV/JSON data</a> · Slicer-measured, not physically printed yet</p>
+      </div>
+    </div>
     <section aria-labelledby="real-h" style="margin:8px 0 48px">
       <p class="notice" role="note" style="margin:0 0 12px;max-width:48rem"><strong>Matches prompt?</strong> is a disclosed human call (reviewed 2026-11-07 ET) against the locked FLUX reference — <em>not</em> part of the 100-pt printability rubric. Means below are printability-only. Across 28 human-reviewed rows (T01–T06 all generators + HY T07/T08): <strong>12 yes · 14 partial · 2 no</strong>. Rows marked <span class="match match-no">no</span> (wrong object) are excluded from any “best / highest” claim. Flagship case: Hunyuan3D-2.1 T03 scored <strong>96.7</strong> but is a long hex prism, not a flat nut.</p>
       <p class="eyebrow">Rubric v0.2 · re-scored 2026-10-31 ET (first scored 2026-10-30)</p>
@@ -519,7 +530,7 @@
         </thead>
         <tbody>
           <tr>
-            <td><img class="thumb" src="../img/n01_closed_cube.png" alt="" /></td>
+            <td><img class="thumb" src="../img/n01_closed_cube.png" alt="" loading="lazy" width="578" height="578" /></td>
             <td>n01_closed_cube</td>
             <td><span class="tag">control</span></td>
             <td class="num"><span class="score score-ok">100</span></td>
@@ -530,7 +541,7 @@
             <td class="num">5h 21m</td>
           </tr>
           <tr>
-            <td><img class="thumb" src="../img/pd_capsule.png" alt="" /></td>
+            <td><img class="thumb" src="../img/pd_capsule.png" alt="" loading="lazy" width="578" height="578" /></td>
             <td>pd_capsule</td>
             <td><span class="tag">control</span></td>
             <td class="num"><span class="score score-ok">90.2</span></td>
@@ -541,7 +552,7 @@
             <td class="num">51m</td>
           </tr>
           <tr>
-            <td><img class="thumb" src="../img/pd_torus.png" alt="" /></td>
+            <td><img class="thumb" src="../img/pd_torus.png" alt="" loading="lazy" width="578" height="578" /></td>
             <td>pd_torus</td>
             <td><span class="tag">control</span></td>
             <td class="num"><span class="score score-mid">88.2</span></td>
@@ -552,7 +563,7 @@
             <td class="num">1h 17m</td>
           </tr>
           <tr>
-            <td><img class="thumb" src="../img/n05_thin_plate.png" alt="" /></td>
+            <td><img class="thumb" src="../img/n05_thin_plate.png" alt="" loading="lazy" width="578" height="578" /></td>
             <td>n05_thin_plate</td>
             <td><span class="tag">thin wall</span></td>
             <td class="num"><span class="score score-ok">90</span></td>
@@ -563,7 +574,7 @@
             <td class="num">12m</td>
           </tr>
           <tr>
-            <td><img class="thumb" src="../img/n04_intersecting_tets.png" alt="" width="56" height="56" /></td>
+            <td><img class="thumb" src="../img/n04_intersecting_tets.png" alt="" width="56" height="56" loading="lazy" /></td>
             <td>n04_intersecting_tets</td>
             <td><span class="tag">self-intersect</span></td>
             <td class="num"><span class="score score-mid">80</span></td>
@@ -574,7 +585,7 @@
             <td class="num">1h 57m</td>
           </tr>
           <tr>
-            <td><img class="thumb" src="../img/n02_open_cube.png" alt="" /></td>
+            <td><img class="thumb" src="../img/n02_open_cube.png" alt="" loading="lazy" width="578" height="578" /></td>
             <td>n02_open_cube</td>
             <td><span class="tag">broken</span></td>
             <td class="num"><span class="score score-bad">35</span></td>
@@ -585,7 +596,7 @@
             <td class="num">5h 21m</td>
           </tr>
           <tr>
-            <td><img class="thumb" src="../img/n03_internal_wall.png" alt="" width="56" height="56" /></td>
+            <td><img class="thumb" src="../img/n03_internal_wall.png" alt="" width="56" height="56" loading="lazy" /></td>
             <td>n03_internal_wall</td>
             <td><span class="tag">non-manifold</span></td>
             <td class="num"><span class="score score-bad">30</span></td>
@@ -688,7 +699,9 @@
       </div>
     </section>
 
-    <div class="band" style="margin-top:48px">
+    <p class="muted" style="margin:0 0 16px">Got your own mesh? <a href="../check/">Check your STL, OBJ or GLB free in your browser</a>: watertight, non-manifold edges, parts and bed contact with the same definitions as rubric v0.2. Nothing is uploaded.</p>
+    <p class="muted" style="margin:0 0 16px">Building an AI 3D generator? <a href="../partners/" data-grow="scorecard_partner_cta">See our labeled founding-partner slot or send credits to benchmark your newest model</a> — scores always stay independent.</p>
+    <div class="band cv-closing" style="margin-top:48px">
       <div>
         <h2>Queued: Meshy 7.1, Hitem3D, Rodin, MakeIt3D, TRELLIS</h2>
       <p class="muted"><a href="../compare/meshy-vs-tripo/">Meshy vs Tripo</a> printability head-to-head is live (Meshy 6 Lite ~77.9 vs Tripo H2.5 free export ~78.3).</p>
@@ -705,7 +718,8 @@
         <div><a class="btn btn-ghost" href="../feed.xml">RSS</a> <a class="btn btn-ghost" href="../data/">Download the data</a> <a class="btn btn-ghost" href="../newsletter/">Newsletter page</a></div>
       </div>
     </div>
-  </main>
+  <section class="cv-endlinks"><p class="cv-next"><a class="btn btn-ghost" href="../compare/free-ai-3d-generators/" data-grow="scorecard_end_next">Compare all four free generators →</a></p></section>
+</main>
 
   <footer class="site-footer">
     <div class="wrap legal">Scores from OrcaSlicer 2.4.2 + trimesh · rubric v0.2 · 2026-10-31 ET · <a href="../data/">Open data (CSV/JSON, CC BY 4.0)</a> · Privacy: cookieless page-view and link-click counts only, no cookies or personal data · <a href="/printready/privacy/">Privacy</a> · <a href="/printready/terms/">Terms</a> · <a href="mailto:basileion.ops@gmail.com">Contact</a> · <a href="/printready/partners/">Sponsor</a></div>

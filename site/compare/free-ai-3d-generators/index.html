@@ -40,15 +40,23 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap section">
+  <main id="main" class="wrap section cv-main">
     <p class="eyebrow">Compare · 4 free-to-run generators · T01–T06 · rubric v0.2 · updated 2026-11-26 ET</p>
-    <h1>Free AI 3D generators for 3D printing (4 scored, open data)</h1>
-    <ul class="lede" style="margin:8px 0 16px">
+    <h1>Find a free AI 3D generator for your 3D printer</h1>
+    <div class="cv-hero">
+      <p class="lede cv-sub">Compare four free-to-run generators on the same prompts, including downloads and licenses for selling prints.</p>
+      <div class="cta-row cv-actions"><a class="btn btn-primary" href="../../check/" data-grow="free_hero_check">Check your STL free</a><a class="btn btn-ghost" href="../../scorecard/" data-grow="free_hero_full_scorecard">Full scorecard</a><a class="btn btn-ghost" href="../../costs/" data-grow="free_hero_costs_and_licenses">Costs and licenses</a></div>
+      <div class="cv-proof">
+        <p><strong>4 generators scored</strong> · Hunyuan3D-2.1 ~83.2 · Hunyuan3D-2 ~82.2 · Tripo H2.5 ~78.3 · Meshy 6 Lite ~77.9 (mean printability, same 6 prompts)</p>
+        <p><strong>Data last updated:</strong> <time datetime="2026-11-07">2026-11-07</time> · <a href="../../data/">Open CSV/JSON data</a> · Slicer-measured, not physically printed yet</p>
+      </div>
+    </div>
+    <ul class="cv-intro" style="margin:8px 0 16px">
       <li><strong>No single winner.</strong> On the same 6 locked prompts, Hunyuan3D-2.1 has the highest printability mean (~83.2; 6/6 watertight, 0 hard-fails), then Hunyuan3D-2 (~82.2; 5/6 watertight; T05 26.9 hard-fail). Tripo H2.5 free export (~78.3) and Meshy 6 Lite free plan (~77.9) are a near tie. A few points on 6 prompts is not a meaningful crown.</li>
       <li><strong>What we measured:</strong> raw meshes checked with trimesh and sliced in OrcaSlicer 2.4.2 (Bambu Lab A1, 0.4 mm nozzle, 0.20 mm Standard, Generic PLA). Slicer-measured only; nothing physically printed yet. Full rows: <a href="../../scorecard/">scorecard</a> · <a href="../../data/scores.csv" data-grow="data_download">scores.csv</a>.</li>
       <li><strong>Hunyuan3D-2.1 plate caveat:</strong> main-table scores for T01/T04/T05/T06 included a Space-rembg ground plate (an input artifact). Matted re-test scores: T01 86.6, T04 98.2, T05 72.2, T06 95.6. The ~83.2 mean keeps the original run for protocol parity. Details: <a href="../hunyuan3d-2-vs-2-1/">Hunyuan3D-2 vs 2.1</a>.</li>
       <li><strong>Not scored here:</strong> Meshy 7.1 (Pro download) and newer paid Tripo models, plus Rodin, TRELLIS, Hitem3D and MakeIt3D, are queued.</li>
-      <li>Making gifts? <a href="../../guides/ai-3d-printed-holiday-gifts/">Best free generator per holiday gift</a>.</li>
+      <li>New 3D printer? <a href="../../guides/ai-3d-printed-holiday-gifts/">Start with AI-generated first prints</a>.</li>
       <li>Pairwise pages: <a href="../meshy-vs-tripo/">Meshy vs Tripo</a> · <a href="../meshy-6-lite-vs-hunyuan3d-2-1/">Meshy 6 Lite vs Hunyuan3D-2.1</a> · <a href="../hunyuan3d-2-vs-2-1/">Hunyuan3D-2 vs 2.1</a>.</li>
     </ul>
 
@@ -140,7 +148,8 @@
         <p class="form-note" style="margin:0">Confirmation email required. <a href="/printready/privacy/">Privacy</a>. Or <a href="../../feed.xml" data-grow="rss">RSS</a>.</p>
       </div>
     </div>
-  </main>
+  <section class="cv-endlinks"><p class="cv-next"><a class="btn btn-ghost" href="../../costs/" data-grow="free_end_next">See costs and licenses →</a></p></section>
+</main>
   <footer class="site-footer">
     <div class="wrap legal">Compare page 2026-11-26 · 4 generators, T01–T06 means: HY2.1 ~83.2 · HY2 ~82.2 · Tripo H2.5 ~78.3 · Meshy 6 Lite ~77.9 · <a href="../../data/">Open data (CSV/JSON, CC BY 4.0)</a> · Privacy: cookieless page-view and link-click counts only · <a href="/printready/privacy/">Privacy</a> · <a href="/printready/terms/">Terms</a> · <a href="mailto:basileion.ops@gmail.com">Contact</a> · <a href="/printready/partners/">Sponsor</a></div>
   </footer>

@@ -43,11 +43,20 @@
     </div>
   </header>
 
-  <main id="main" class="wrap section">
-    <p class="eyebrow">Founding partners · holiday window</p>
-    <h1>Put your generator in front of people who actually print.</h1>
-    <p class="lede">PrintReady AI benchmarks AI text- and image-to-3D generators on one question: does the mesh slice and print? We are opening a small number of founding partner slots for AI 3D generators and 3D printing brands.</p>
-    <div class="card" style="max-width:40rem">
+  <main id="main" class="wrap section cv-main">
+    <p class="eyebrow">Founding partners · labeled Sponsored placements</p>
+    <h1>Partner with an independent benchmark for 3D-printer owners</h1>
+    <div class="cv-hero">
+      <p class="lede cv-sub">Help printer owners choosing an AI 3D generator discover yours through clearly labeled Sponsored placements.</p>
+      <div class="cta-row cv-actions"><a class="btn btn-primary" href="mailto:basileion.ops@gmail.com?subject=PrintReady%20founding%20partner%20slot" data-grow="partners_hero_contact">Ask about a Sponsored partner slot</a><a class="btn btn-ghost" href="#partner-offer" data-grow="partners_hero_offer">See partner details</a></div>
+      
+      <div class="cv-proof">
+        <p><strong>4 generators scored</strong> · Hunyuan3D-2.1 ~83.2 · Hunyuan3D-2 ~82.2 · Tripo H2.5 ~78.3 · Meshy 6 Lite ~77.9 (mean printability, same 6 prompts)</p>
+        <p><strong>Data last updated:</strong> <time datetime="2026-11-07">2026-11-07</time> · <a href="../data/">Open CSV/JSON data</a> · Slicer-measured, not physically printed yet</p>
+      </div>
+    </div>
+    <p>PrintReady AI benchmarks AI text- and image-to-3D generators on one question: does the mesh slice and print? We are opening a small number of founding partner slots for AI 3D generators and 3D printing brands.</p>
+    <div class="card" id="partner-offer" style="max-width:40rem">
       <h2>What a founding partner gets</h2>
       <ul>
         <li>A <strong>featured generator</strong> card on the scorecard and comparison pages, clearly labeled <em>Sponsored</em>.</li>
@@ -60,9 +69,20 @@
         <li>Disclosure. Every paid placement and affiliate link is labeled where it appears.</li>
       </ul>
       <p style="margin-top:20px">The site is new, so we are starting with credits and partner badges rather than a rate card. Tell us what you would like to test.</p>
-      <p style="margin-top:12px"><a class="btn btn-primary" href="mailto:basileion.ops@gmail.com?subject=PrintReady%20founding%20partner%20slot" data-grow="partner_contact">Ask about a partner slot</a> <a class="btn btn-ghost" href="../methodology/">See the method</a></p>
+      <p style="margin-top:12px"><a class="btn btn-ghost" href="mailto:basileion.ops@gmail.com?subject=PrintReady%20founding%20partner%20slot" data-grow="partner_contact">Ask about a partner slot</a> <a class="btn btn-ghost" href="../methodology/">See the method</a></p>
     </div>
-  </main>
+  <section class="cv-closing card" id="end-next" aria-labelledby="end-next-h">
+      <h2 id="end-next-h">Get the next printability scores by email</h2>
+      <p>Free updates when we score more AI 3D generators.</p>
+      <form class="form cv-form" action="https://app.kit.com/forms/10124123/subscriptions" method="post" aria-label="Get Friday scores by email">
+          <label class="skip" for="partners-end-email">Email</label>
+          <input id="partners-end-email" type="email" name="email_address" required placeholder="you@example.com" autocomplete="email" />
+          <button class="btn btn-primary" type="submit" data-grow="partners_end_newsletter">Get Friday scores</button>
+        </form>
+        <p class="form-note">Free, double opt-in, unsubscribe anytime. <a href="/printready/privacy/">Privacy</a>.</p>
+      <p class="cv-next"><a class="btn btn-ghost" href="../scorecard/" data-grow="partners_end_next">See the independent scorecard →</a></p>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="wrap legal">No dark patterns · free newsletter · sample scorecard is free · Privacy: cookieless page-view and link-click counts only, no cookies or personal data · <a href="/printready/privacy/">Privacy</a> · <a href="/printready/terms/">Terms</a> · <a href="mailto:basileion.ops@gmail.com">Contact</a></div>
