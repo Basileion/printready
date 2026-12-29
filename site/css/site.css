@@ -239,3 +239,27 @@ summary:focus-visible,label:focus-visible{outline:2px solid var(--ds-focus);outl
  .cv-intro,.main{overflow-wrap:break-word}
  [id]{scroll-margin-top:150px}
 }
+
+.cv-article{max-width:60rem}
+.cv-article h2{margin-top:36px}
+.cv-article p,.cv-article li{color:var(--ds-ink-2)}
+.cv-article .table-wrap+p{margin-top:12px}
+.cv-article th[scope=row]{text-transform:none;letter-spacing:0;font-size:14px;color:var(--ds-ink)}
+.cv-related{margin-top:36px}
+.cv-related h2{font-size:var(--ds-t-xl)}
+@media(max-width:600px){.cv-related a{display:inline-block;padding:8px 0}}
+
+/* Keep narrow-screen navigation inside the viewport. */
+@media (max-width:600px){
+ .site-header .nav{gap:0 12px;padding-block:4px}
+ .site-header .brand{display:inline-flex;align-items:center;min-height:32px}
+ .site-header .nav nav{min-width:0;max-width:100%;flex:1 1 100%}
+ .site-header .nav-links{width:100%;max-width:100%;justify-content:space-between;column-gap:8px;overflow-x:auto}
+ .site-header .nav-links a{font-size:13px;min-width:24px;justify-content:center}
+ main [style*="overflow-x"]{max-width:100%;overflow-x:auto}
+ main{overflow-wrap:break-word}
+}
+@media (max-width:360px){
+ .site-header .nav-links{justify-content:flex-start;column-gap:6px}
+ .site-header .nav-links a{font-size:12px}
+}

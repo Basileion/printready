@@ -3,10 +3,12 @@
 > Benchmark that scores AI text-to-3D and image-to-3D generators on printability (watertight, manifold, wall thickness, hollow skin, bed contact, real tree supports, slicer success) — not looks. Rubric v0.2 scores dated 2026-10-31 (America/New_York); first scores 2026-10-30.
 
 ## Key pages
+- [Guide: Best AI 3D generator for 3D printing (2026)](https://basileion.github.io/printready/guides/best-ai-3d-generator-for-3d-printing/)
+- [Guide: Which free AI 3D generator makes printable STL models?](https://basileion.github.io/printready/guides/free-ai-3d-generators-printable-stl/)
 - [Home](https://basileion.github.io/printready/)
 - [Scorecard: Hunyuan3D-2, Hunyuan3D-2.1, Meshy 6 Lite + test meshes](https://basileion.github.io/printready/scorecard/)
 - [Compare: Free AI 3D generators for 3D printing (4 scored)](https://basileion.github.io/printready/compare/free-ai-3d-generators/) — Hunyuan3D-2.1 ~83.2, Hunyuan3D-2 ~82.2, Tripo H2.5 free export ~78.3, Meshy 6 Lite free plan ~77.9
-- [Guide: AI 3D-printed holiday gifts, best free generator per gift](https://basileion.github.io/printready/guides/ai-3d-printed-holiday-gifts/) — mug Meshy 6 Lite 99.5, phone stand Hunyuan3D-2 100, planter Tripo H2.5 96.5, fox Hunyuan3D-2 86.9
+- [Guide: New 3D printer? Start here with AI-generated first prints](https://basileion.github.io/printready/guides/ai-3d-printed-holiday-gifts/) — mug Meshy 6 Lite 99.5, phone stand Hunyuan3D-2 100, planter Tripo H2.5 96.5, fox Hunyuan3D-2 86.9
 - [Compare: Hunyuan3D-2 vs Hunyuan3D-2.1 (same 6 prompts)](https://basileion.github.io/printready/compare/hunyuan3d-2-vs-2-1/)
 - [Compare: Meshy 6 Lite vs Hunyuan3D-2.1 (same 6 prompts)](https://basileion.github.io/printready/compare/meshy-6-lite-vs-hunyuan3d-2-1/)
 - [Compare: Meshy vs Tripo (printability head-to-head)](https://basileion.github.io/printready/compare/meshy-vs-tripo/) — Meshy 6 Lite ~77.9 vs Tripo H2.5 free export ~78.3
